@@ -18,6 +18,22 @@ This plugin is extremely delicate. There is a reason why Drag and Drop hasn’t 
 * [ ] Test allowed total # of files that can be dropped at a time (iOS only)
 * [ ] Make sure a combination of allowed file types and specific file extensions work
 
+**Apps to test with**
+
+For iOS:
+
+* Photos
+* Files
+* Notes
+* Messages
+
+For Android:
+
+* Files
+* OneDrive/OneDrive Photos
+* Samsung Gallery (if available)
+* Messages
+
 Once you are finished testing go on to the next section.
 
 ## Making a Pull Request
